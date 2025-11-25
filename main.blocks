@@ -1,0 +1,19 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="xXZF?X[T5C]E4l%aihmv">zzzzzzzzzzzzzzaaaaaaacccccccchhhhhhhhhhhhhyyyyyyyy</variable></variables><block type="pxt-on-start" id="DF?GZ)6trk;w_xaWQNdH" x="0" y="0"></block><block type="device_forever" id="yHPYzc|xUfBX706]CI=|" x="350" y="322"><statement name="HANDLER"><block type="music_playable_play" id="6)CX[MPYEqkk|+b##@(i"><field name="playbackMode">music.PlaybackMode.InBackground</field><value name="toPlay"><shadow type="music_tone_playable" id="GhnLWL/Q+GIkkC*aey*{"><value name="note"><shadow type="device_note" id="!{DO(`*o1~q:Z%{:+[Xu"><field name="name">262</field></shadow></value><value name="duration"><shadow type="device_beat" id="x_Pv.1|2IPYpjKdm1yw7"><field name="fraction">BeatFraction.Breve</field></shadow></value></shadow></value><next><block type="device_show_leds" id="#1$5)Jt8%UTL[THEmC!^"><field name="LEDS">`
+        # . . . # 
+        # # . . # 
+        # . # . # 
+        # . . # # 
+        # . . . #
+        `</field><next><block type="device_show_leds" id="2-3[#s%X-hO+,9_$M5[;"><field name="LEDS">`
+        # # # . . 
+        # . . . . 
+        # # # . . 
+        # . . . . 
+        # # # . .
+        `</field><next><block type="device_show_leds" id="o]IZ+4z?`kyI%%iypbI*"><field name="LEDS">`
+        # # # # . 
+        # . # # . 
+        # # # # . 
+        # . # # . 
+        # # # # .
+        `</field><next><block type="music_playable_play" id="MMD#)sUSqw/q6)PBu3:{"><field name="playbackMode">music.PlaybackMode.InBackground</field><value name="toPlay"><shadow type="music_tone_playable" id="u_:,eijI-a=yG%Iv]Fd["><value name="note"><shadow type="device_note" id="H0[h}2v!TfHyLTEPD=gJ"><field name="name">262</field></shadow></value><value name="duration"><shadow type="device_beat" id="KZ@ZkB`8{aE:a6@A@su%"><field name="fraction">BeatFraction.Whole</field></shadow></value></shadow><block type="music_tone_playable" id="QcbN4!JqjH}!Cn|%8x`A"><value name="note"><shadow type="device_note" id="zg~M{D{H.O$CH}p]m3Bd"><field name="name">262</field></shadow></value><value name="duration"><shadow type="device_beat" id="oC;s:L^LE2s|ls4wk:c%"><field name="fraction">BeatFraction.Breve</field></shadow></value></block></value><next><block type="music_playable_play" id="t:O19FSD[E/8n16ycPh?"><field name="playbackMode">music.PlaybackMode.InBackground</field><value name="toPlay"><shadow type="music_tone_playable" id="IT_A8Kv]`^_X+8]J//C="><value name="note"><shadow type="device_note" id="!XqqmPoosUoy4R_796o3"><field name="name">262</field></shadow></value><value name="duration"><shadow type="device_beat" id="RahrzPI1CvE1z^h7_w*e"><field name="fraction">BeatFraction.Breve</field></shadow></value></shadow></value><next><block type="variables_change" id="C-1`vT,7=QEV.%[#B]?#"><field name="VAR" id="xXZF?X[T5C]E4l%aihmv">zzzzzzzzzzzzzzaaaaaaacccccccchhhhhhhhhhhhhyyyyyyyy</field><value name="VALUE"><shadow type="math_number" id="7G_X2q@i25Yu:$FW|o.~"><field name="NUM">1</field></shadow></value><next><block type="variables_change" id=")qNYg3f#_P%ws0MvE-)p"><field name="VAR" id="xXZF?X[T5C]E4l%aihmv">zzzzzzzzzzzzzzaaaaaaacccccccchhhhhhhhhhhhhyyyyyyyy</field><value name="VALUE"><shadow type="math_number" id=".cUq+*;Yp`Ry_@2JJnsz"><field name="NUM">1</field></shadow></value></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block></xml>
